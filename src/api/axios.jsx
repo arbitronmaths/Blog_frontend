@@ -1,7 +1,7 @@
 import axios from 'axios';
 
 const API = axios.create({
-    baseURL: 'http://localhost:3000/api',
+    baseURL: 'https://blog-backend-ds2s.onrender.com/api',
 });
 API.interceptors.request.use((config) => {
     const token = localStorage.getItem('token');
